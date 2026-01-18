@@ -104,11 +104,22 @@ jupyter notebook notebooks/04_prediction_map.ipynb
 
 ## 📸 Screenshots
 
-_Add screenshots of:_
+<img width="1920" height="1080" alt="Screenshot (268)" src="https://github.com/user-attachments/assets/ee997e54-8bab-4cda-b610-503878f2f3d3" />
+<img width="1920" height="1080" alt="Screenshot (269)" src="https://github.com/user-attachments/assets/37725fb7-4341-407b-a371-36c616704284" />
+<img width="1920" height="1080" alt="Screenshot (270)" src="https://github.com/user-attachments/assets/803a3507-2907-4dc6-9625-2bb0127305c9" />
+<img width="1920" height="1080" alt="Screenshot (271)" src="https://github.com/user-attachments/assets/edb03093-f23b-4c96-ae3e-d628a8b1829d" />
+<img width="1920" height="1080" alt="Screenshot (272)" src="https://github.com/user-attachments/assets/c58140c8-c73a-4c8a-8a47-e9588fa7ed3d" />
+<img width="1920" height="1080" alt="Screenshot (273)" src="https://github.com/user-attachments/assets/88f7b782-c9e0-44e4-97db-80ba76b70057" />
+<img width="1920" height="1080" alt="Screenshot (274)" src="https://github.com/user-attachments/assets/f8a3f74b-579a-4e4d-b6ff-03ec1263b54f" />
+<img width="1920" height="1080" alt="Screenshot (275)" src="https://github.com/user-attachments/assets/000f1f1a-87ea-45a5-a7df-a4559edf255b" />
+<img width="1920" height="1080" alt="Screenshot (276)" src="https://github.com/user-attachments/assets/42879339-0c0a-41d8-b2b9-c7248f7f5049" />
+<img width="1920" height="1080" alt="Screenshot (277)" src="https://github.com/user-attachments/assets/433f4e5d-bfdb-4df4-99db-0ab97e2f207e" />
+<img width="1920" height="1080" alt="Screenshot (278)" src="https://github.com/user-attachments/assets/abbe9330-4efe-4932-9542-f069451e3992" />
+<img width="1920" height="1080" alt="Screenshot (279)" src="https://github.com/user-attachments/assets/139bc0c3-5581-498b-888d-455ed6f336c6" />
+<img width="1920" height="1080" alt="Screenshot (280)" src="https://github.com/user-attachments/assets/99ba4574-608d-4a30-acee-39561cb9c8eb" />
+<img width="1920" height="1080" alt="Screenshot (281)" src="https://github.com/user-attachments/assets/1e5c5d70-f350-4f42-a393-0e1b3f2b7f6b" />
+<img width="1920" height="1080" alt="Screenshot (267)" src="https://github.com/user-attachments/assets/d35a9054-e90c-48c3-b721-ee4fabcdcd31" />
 
-- Data visualizations
-- Model performance metrics
-- Interactive fire risk map
 
 ## 🔮 Future Enhancements
 
