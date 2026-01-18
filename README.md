@@ -104,11 +104,6 @@ jupyter notebook notebooks/04_prediction_map.ipynb
 
 ## 📸 Screenshots
 
-<img width="1920" height="1080" alt="Screenshot (268)" src="https://github.com/user-attachments/assets/ee997e54-8bab-4cda-b610-503878f2f3d3" />
-<img width="1920" height="1080" alt="Screenshot (269)" src="https://github.com/user-attachments/assets/37725fb7-4341-407b-a371-36c616704284" />
-<img width="1920" height="1080" alt="Screenshot (270)" src="https://github.com/user-attachments/assets/803a3507-2907-4dc6-9625-2bb0127305c9" />
-<img width="1920" height="1080" alt="Screenshot (271)" src="https://github.com/user-attachments/assets/edb03093-f23b-4c96-ae3e-d628a8b1829d" />
-<img width="1920" height="1080" alt="Screenshot (272)" src="https://github.com/user-attachments/assets/c58140c8-c73a-4c8a-8a47-e9588fa7ed3d" />
 <img width="1920" height="1080" alt="Screenshot (273)" src="https://github.com/user-attachments/assets/88f7b782-c9e0-44e4-97db-80ba76b70057" />
 <img width="1920" height="1080" alt="Screenshot (274)" src="https://github.com/user-attachments/assets/f8a3f74b-579a-4e4d-b6ff-03ec1263b54f" />
 <img width="1920" height="1080" alt="Screenshot (275)" src="https://github.com/user-attachments/assets/000f1f1a-87ea-45a5-a7df-a4559edf255b" />
