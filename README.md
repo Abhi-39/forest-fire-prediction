@@ -104,6 +104,7 @@ jupyter notebook notebooks/04_prediction_map.ipynb
 
 ## 📸 Screenshots
 
+<img width="1920" height="1080" alt="Screenshot (272)" src="https://github.com/user-attachments/assets/8fe0b7fe-4807-4765-a6b4-036874a72768" />
 <img width="1920" height="1080" alt="Screenshot (273)" src="https://github.com/user-attachments/assets/88f7b782-c9e0-44e4-97db-80ba76b70057" />
 <img width="1920" height="1080" alt="Screenshot (274)" src="https://github.com/user-attachments/assets/f8a3f74b-579a-4e4d-b6ff-03ec1263b54f" />
 <img width="1920" height="1080" alt="Screenshot (275)" src="https://github.com/user-attachments/assets/000f1f1a-87ea-45a5-a7df-a4559edf255b" />
@@ -113,7 +114,6 @@ jupyter notebook notebooks/04_prediction_map.ipynb
 <img width="1920" height="1080" alt="Screenshot (279)" src="https://github.com/user-attachments/assets/139bc0c3-5581-498b-888d-455ed6f336c6" />
 <img width="1920" height="1080" alt="Screenshot (280)" src="https://github.com/user-attachments/assets/99ba4574-608d-4a30-acee-39561cb9c8eb" />
 <img width="1920" height="1080" alt="Screenshot (281)" src="https://github.com/user-attachments/assets/1e5c5d70-f350-4f42-a393-0e1b3f2b7f6b" />
-<img width="1920" height="1080" alt="Screenshot (267)" src="https://github.com/user-attachments/assets/d35a9054-e90c-48c3-b721-ee4fabcdcd31" />
 
 
 ## 🔮 Future Enhancements
